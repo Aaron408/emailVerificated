@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Correo Verificado</title>
+    <style>
+      /* Reset básico para asegurar consistencia */
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+          Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji",
+          "Segoe UI Symbol";
+        line-height: 1.5;
+        color: #333;
+        background-color: #f8fafc; /* Fondo blanco/gris claro */
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+      }
+
+      /* Contenedor principal: centra el contenido en la pantalla */
+      .container {
+        display: flex;
+        min-height: 100vh; /* Ocupa al menos el 100% de la altura de la ventana */
+        align-items: center; /* Centra verticalmente */
+        justify-content: center; /* Centra horizontalmente */
+        padding: 1rem; /* Espaciado interno general */
+        box-sizing: border-box; /* Incluye padding y borde en el tamaño total */
+      }
+
+      /* Estilos de la tarjeta de contenido: el cuadro blanco con el mensaje */
+      .card {
+        width: 100%;
+        max-width: 480px; /* Limita el ancho máximo para pantallas grandes */
+        background-color: #ffffff;
+        border-radius: 0.5rem; /* Bordes redondeados */
+        padding: 2rem; /* Espaciado interno de la tarjeta */
+        text-align: center; /* Centra el texto dentro de la tarjeta */
+        box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+          0 4px 6px -2px rgba(0, 0, 0, 0.05); /* Sombra sutil */
+        box-sizing: border-box;
+      }
+
+      /* Contenedor del icono: para centrar el SVG */
+      .icon-wrapper {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 1.5rem; /* Espacio debajo del icono */
+      }
+
+      /* Estilos del icono SVG */
+      .icon {
+        width: 80px;
+        height: 80px;
+        color: #1e40af; /* Color azul principal */
+        /* stroke: currentColor; /* Usa el color definido por 'color' */
+        /* stroke-width: 2; */
+        /* stroke-linecap: round; */
+        /* stroke-linejoin: round; */
+      }
+
+      /* Estilos del título principal */
+      .title {
+        font-size: 2.25rem; /* Tamaño de fuente grande */
+        font-weight: 700; /* Negrita */
+        color: #1f2937; /* Gris oscuro para el texto */
+        margin-bottom: 1rem; /* Espacio debajo del título */
+      }
+
+      /* Estilos del párrafo de descripción */
+      .description {
+        font-size: 1rem; /* Tamaño de fuente base */
+        color: #4b5563; /* Gris medio para el texto */
+        margin-bottom: 2rem; /* Espacio debajo de la descripción */
+      }
+      /* Media queries para responsividad: ajusta estilos en diferentes tamaños de pantalla */
+      @media (min-width: 640px) {
+        /* Para pantallas pequeñas (sm) y más grandes */
+        .card {
+          padding: 2.5rem; /* Aumenta el padding de la tarjeta */
+        }
+        .title {
+          font-size: 2.5rem; /* Aumenta el tamaño del título */
+        }
+        .description {
+          font-size: 1.125rem; /* Aumenta el tamaño de la descripción */
+        }
+      }
+
+      @media (min-width: 1024px) {
+        /* Para pantallas grandes (lg) y más grandes */
+        .card {
+          padding: 3rem; /* Aumenta aún más el padding de la tarjeta */
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="card">
+        <div class="icon-wrapper">
+          <!-- Icono de CheckCircle en SVG (equivalente a Lucide React) -->
+          <svg
+            class="icon"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <path d="m9 11 3 3L22 4"></path>
+          </svg>
+        </div>
+        <h1 class="title">¡Correo Verificado Exitosamente!</h1>
+        <p class="description">
+          Tu dirección de correo electrónico ha sido verificada. Ahora puedes
+          acceder a todas las funciones de la aplicación.
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
